@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI SMART WORKS — PARK JIWON PORTFOLIO</title>
+  <meta name="description" content="AI SMART WORKS — 박지원(Hallym University Business Administration) 실무형 데이터 분석 및 AI 전략 포트폴리오">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- Subtle noise grain -->
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- Initial Fast Loader -->
+  <div id="initial-loader" aria-label="Loading Screen">
+    <div class="loader-brand">AI SMART WORKS</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- Global Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Home">
+        <span class="logo-main">AI SMART WORKS</span>
+        <span class="logo-sub">PARK JIWON PORTFOLIO</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">HOME</a></li>
+          <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+          <li><a href="#archive" class="nav-link">ARCHIVE</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       PAGE 1: HOME VIEW
+       ========================================================================= -->
+  <section id="view-home" class="page-view active">
+    <!-- Hero Section -->
+    <div class="hero-section">
+      <div class="container">
+        <div class="hero-meta-badge">
+          <span class="dot"></span>
+          AI SMART WORK 2024 PORTFOLIO
+        </div>
+
+        <h1 class="hero-title">
+          AI SMART<br>WORKS.
+        </h1>
+
+        <p class="hero-subtitle">
+          데이터 기반의 문제 해결과 AI 엔지니어링을 결합하여 실질적인 비즈니스 임팩트와 경영 전략을 도출합니다.
+        </p>
+
+        <!-- Profile Metadata Bar -->
+        <div class="hero-profile-bar">
+          <div class="profile-field">
+            <div class="profile-field-label">Name</div>
+            <div class="profile-field-value">PARK JIWON</div>
+          </div>
+          <div class="profile-field">
+            <div class="profile-field-label">Affiliation</div>
+            <div class="profile-field-value">HALLYM UNIVERSITY</div>
+          </div>
+          <div class="profile-field">
+            <div class="profile-field-label">Major</div>
+            <div class="profile-field-value">BUSINESS ADMINISTRATION</div>
+          </div>
+          <div class="profile-field">
+            <div class="profile-field-label">Focus Area</div>
+            <div class="profile-field-value">AI Analytics &amp; Strategic Decision</div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            <span>대표 프로젝트 보기</span>
+            <span>→</span>
+          </a>
+          <a href="#archive" class="btn-secondary">
+            <span>아카이브 열람</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Representative Project Showcase -->
+    <div class="container" style="padding-top: 60px;">
+      <div class="section-header" style="padding-top: 20px; padding-bottom: 30px;">
+        <span class="section-label">REPRESENTATIVE WORK</span>
+        <h2 class="section-title">FEATURED PROJECT</h2>
+      </div>
+
+      <div class="featured-card">
+        <div class="featured-grid">
+          <div class="featured-visual">
+            <img src="assets/images/preview/cover.webp" alt="WOW 멤버십 전략 보고서 표지 미리보기" loading="lazy">
+          </div>
+          <div class="featured-content">
+            <div>
+              <div class="featured-tags">
+                <span class="tag-badge featured">FINAL PROJECT</span>
+                <span class="tag-badge">BUSINESS ANALYTICS</span>
+                <span class="tag-badge">AI STRATEGY</span>
+              </div>
+              <h3 class="featured-heading">와우(WOW) 멤버십 고객 이탈 방지 및 수익성 개선 전략</h3>
+              <p class="featured-summary">
+                쿠팡 8,000명 고객 실증 데이터를 분석하여 해지 위험 고객을 사전 식별하고, 일괄 쿠폰 지급의 비효율성을 극복하는 4단계 타깃 개입 전략 및 CLV 기반 예산 배분 모델을 수립했습니다.
+              </p>
+              
+              <div class="featured-metrics">
+                <div>
+                  <div class="metric-num">3.14배</div>
+                  <div class="metric-lbl">상위 10% 해지 Lift</div>
+                </div>
+                <div>
+                  <div class="metric-num">0.731</div>
+                  <div class="metric-lbl">ROC-AUC 테스트</div>
+                </div>
+                <div>
+                  <div class="metric-num">16.4%</div>
+                  <div class="metric-lbl">경쟁사 병행 해지율</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-top: 10px;">
+              <a href="#projects" class="btn-primary" style="padding: 12px 24px; font-size: 0.85rem;">
+                <span>프로젝트 상세 분석 읽기</span>
+                <span>→</span>
+              </a>
+              <button class="btn-secondary" style="padding: 12px 20px; font-size: 0.85rem;" data-modal-target="embeds/ebook/index.html" data-modal-title="와우 멤버십 인터랙티브 3D E-Book">
+                <span>3D E-Book 열람</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 2: PROJECTS VIEW (WOW MEMBERSHIP FULL DETAIL)
+       ========================================================================= -->
+  <section id="view-projects" class="page-view">
+    <div class="container project-detail-container">
+      <div class="section-header">
+        <a href="#home" class="detail-nav-back">← HOME으로 돌아가기</a>
+        <span class="section-label">AI SMART WORK CAPSTONE PROJECT</span>
+        <h2 class="section-title">WOW MEMBERSHIP</h2>
+        <p class="section-desc">
+          데이터 기반 와우 멤버십 고객 이탈 방지 및 수익성 개선 전략 수립
+        </p>
+      </div>
+
+      <!-- Project Metadata Grid -->
+      <div class="project-meta-grid">
+        <div>
+          <div class="profile-field-label">YEAR</div>
+          <div class="profile-field-value">2024</div>
+        </div>
+        <div>
+          <div class="profile-field-label">CATEGORY</div>
+          <div class="profile-field-value">Data Analytics &amp; Strategic Planning</div>
+        </div>
+        <div>
+          <div class="profile-field-label">CORE AI &amp; TOOLS</div>
+          <div class="profile-field-value">Python, Scikit-learn, Logistic, SHAP</div>
+        </div>
+        <div>
+          <div class="profile-field-label">DELIVERABLES</div>
+          <div class="profile-field-value">Report(PDF/DOCX), 3D E-Book, Motion Deck</div>
+        </div>
+      </div>
+
+      <!-- A. Project Intro & Visual Overview -->
+      <div class="detail-section-block">
+        <h3 class="detail-section-title">A. Project Intro</h3>
+        <div class="featured-card" style="margin-bottom: 24px;">
+          <div class="featured-grid">
+            <div class="featured-visual" style="max-height: 480px;">
+              <img src="assets/images/preview/cover.webp" alt="전략 보고서 대표 이미지">
+            </div>
+            <div class="featured-content" style="justify-content: center;">
+              <div class="tag-badge featured" style="width: fit-content; margin-bottom: 12px;">Executive Overview</div>
+              <h4 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px;">
+                "쿠폰 남발 대신, 데이터가 지목한 고위험군에 정밀 개입한다"
+              </h4>
+              <p style="color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem;">
+                본 프로젝트는 유료 회원제인 쿠팡 와우 멤버십의 8,000명 실증 고객 데이터를 심층 분석하여, 회원의 해지 원인을 통계적으로 규명하고 한정된 예산 내에서 이탈 방어 효과를 극대화하는 실행 가능한 비즈니스 전략 프레임워크를 수립한 실무 프로젝트입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- B. Overview -->
+      <div class="detail-section-block">
+        <h3 class="detail-section-title">B. Project Overview</h3>
+        <div class="detail-prose">
+          <p>
+            <strong>1. 당면 과제 및 문제 재정의</strong><br>
+            와우 멤버십은 무료 배송·반품, 쿠팡플레이 및 쿠팡이츠 등 다양한 락인(Lock-in) 혜택을 제공하는 핵심 성장 동력입니다. 그러나 마케팅팀은 해지 징후 고객에게 비용 부담이 큰 쿠폰을 일괄 살포해 왔으며, 실제 이탈 방어 기여도나 투자 대비 수익성(ROI)이 객관적으로 검증되지 못한 채 마케팅 비용이 누수되는 구조적 한계가 존재했습니다.
+          </p>
+          <p>
+            <strong>2. 분석 대상 및 데이터 범위</strong><br>
+            고객 8,000명의 16개 핵심 변수(인구통계, 최근 3개월 배송 지연 횟수, 반품률, 쿠팡플레이/이츠 이용 여부, 경쟁사 멤버십 보유 현황, 쿠폰 수령액, RFM 활동 지표 및 실제 익월 해지 여부)를 결측치 없이 정밀 검증하여 모델링 원천으로 삼았습니다.
+          </p>
+          <p>
+            <strong>3. 핵심 분석 발견점</strong><br>
+            • <strong>경쟁사 병행 고객의 취약성:</strong> 네이버플러스 등 경쟁사 멤버십을 병행 보유한 집단의 해지율은 16.4%로 미보유 고객(8.9%) 대비 약 1.84배 높았습니다.<br>
+            • <strong>배송 품질의 파괴력:</strong> 최근 3개월 내 배송 지연 0회 고객의 해지율은 8.2%였으나, 4회 이상 경험 고객은 36.1%로 급증(지연 1회 증가당 해지 오즈비 1.45배 증가).<br>
+            • <strong>멀티 에코시스템의 락인 효과:</strong> 쿠팡이츠와 쿠팡플레이를 동시 사용하는 고객의 해지율은 6.8%에 불과하여 미이용군(16.0%) 대비 2.35배의 강력한 유지력을 확인했습니다.<br>
+            • <strong>일괄 쿠폰의 경제적 한계:</strong> 쿠폰 수령액이 높을수록 해지율이 낮아 보이나, 이는 활동성이 높은 우수 고객이 쿠폰을 더 많이 받는 상관관계에 기인한 착시이며, 순수 인과효과를 고려했을 때 손익분기 인과 반영률이 80%~110%에 달해 전면 살포 시 큰 적자 위험이 나타납니다.
+          </p>
+        </div>
+      </div>
+
+      <!-- C. AI & Tools -->
+      <div class="detail-section-block">
+        <h3 class="detail-section-title">C. AI &amp; Engineering Tools</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 16px;">
+          실제 프로젝트 분석 및 보고서 작성 환경에서 직접 활용된 공학 및 분석 도구군입니다.
+        </p>
+
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-header">
+              <span class="tool-name">Python 3.12</span>
+              <span class="tool-role-badge">CORE LANGUAGE</span>
+            </div>
+            <p class="tool-desc">
+              8,000명 고객 데이터셋 전처리, 통계 지표 산출, 파이프라인 제어 및 CLV/ROI 시뮬레이션 산출.
+            </p>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-header">
+              <span class="tool-name">Scikit-learn</span>
+              <span class="tool-role-badge">MACHINE LEARNING</span>
+            </div>
+            <p class="tool-desc">
+              Stratified 5-Fold 교차검증 기반 로지스틱 회귀 및 Gradient Boosting 모델 구축, 최적 하이퍼파라미터 튜닝.
+            </p>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-header">
+              <span class="tool-name">SHAP Analysis</span>
+              <span class="tool-role-badge">EXPLAINABLE AI</span>
+            </div>
+            <p class="tool-desc">
+              선형 모델의 엄밀한 계수 기반 Shapley 값 도출 및 개별 피처의 해지 위험도 예측 기여도(Feature Attribution) 정량화.
+            </p>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-header">
+              <span class="tool-name">K-Means &amp; RFM</span>
+              <span class="tool-role-badge">SEGMENTATION</span>
+            </div>
+            <p class="tool-desc">
+              고객을 활동성(Recency, Frequency, Monetary)에 따라 4대 핵심 페르소나 및 3개 군집으로 정량 분류.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- D. Final Outputs -->
+      <div class="detail-section-block">
+        <h3 class="detail-section-title">D. Final Output Deliverables</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 20px;">
+          프로젝트의 연구 결과는 종합 분석 보고서(PDF/DOCX), 브라우저 내 3D 인터랙티브 E-Book, 모션 브리프 데크로 완비되어 있어 직접 열람 및 검증이 가능합니다.
+        </p>
+
+        <div class="outputs-grid">
+          <!-- 1. PDF Report -->
+          <div class="output-card">
+            <div class="output-thumb">
+              <img src="assets/images/preview/exec_summary.webp" alt="보고서 요약 썸네일">
+            </div>
+            <div class="output-body">
+              <span class="output-type-tag">DOCUMENT / PDF</span>
+              <h4 class="output-title">최종 전략 보고서 (Full PDF)</h4>
+              <p class="output-desc">
+                경영진 요약, RFM 세분화, SHAP 분석, CLV 예산 배분 및 의사결정 프레임워크가 담긴 19페이지 공식 보고서.
+              </p>
+              <div class="output-actions">
+                <button class="btn-primary btn-sm" data-modal-target="assets/documents/wow_membership_strategy_report.pdf" data-modal-title="와우 멤버십 전략 보고서 (PDF)">
+                  <span>브라우저 미리보기</span>
+                </button>
+                <a href="assets/documents/wow_membership_strategy_report.pdf" download class="btn-secondary btn-sm">
+                  <span>PDF 다운로드</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. 3D E-Book -->
+          <div class="output-card">
+            <div class="output-thumb">
+              <img src="assets/images/preview/rfm_analysis.webp" alt="3D E-Book 썸네일">
+            </div>
+            <div class="output-body">
+              <span class="output-type-tag">INTERACTIVE / 3D E-BOOK</span>
+              <h4 class="output-title">3D 인터랙티브 디지털 북</h4>
+              <p class="output-desc">
+                2382×3368 초고해상도 WebP 렌더링, 실제 책과 동일한 3D 양면 넘김 효과, 목차 탐색 및 줌/팬 뷰어 제공.
+              </p>
+              <div class="output-actions">
+                <button class="btn-primary btn-sm" data-modal-target="embeds/ebook/index.html" data-modal-title="인터랙티브 3D E-Book">
+                  <span>E-Book 실행하기</span>
+                </button>
+                <a href="embeds/ebook/index.html" target="_blank" class="btn-secondary btn-sm">
+                  <span>새 창에서 전체보기</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Motion Intro & Conclusion HTML -->
+          <div class="output-card">
+            <div class="output-thumb">
+              <img src="assets/images/preview/risk_grade.webp" alt="모션 브리프 썸네일">
+            </div>
+            <div class="output-body">
+              <span class="output-type-tag">DIGITAL / MOTION BRIEF</span>
+              <h4 class="output-title">전략 브리프 모션 데크</h4>
+              <p class="output-desc">
+                경영진 대상 1분 요약용 인터랙티브 모션 슬라이드(도입 및 결론 웹 애니메이션 및 나레이션 엔진 내장).
+              </p>
+              <div class="output-actions">
+                <button class="btn-primary btn-sm" data-modal-target="embeds/motion_intro.html" data-modal-title="와우멤버십 모션 브리프 (도입)">
+                  <span>도입 모션 실행</span>
+                </button>
+                <button class="btn-secondary btn-sm" data-modal-target="embeds/motion_conclusion.html" data-modal-title="와우멤버십 모션 브리프 (결론)">
+                  <span>결론 모션 실행</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. DOCX Source -->
+          <div class="output-card">
+            <div class="output-thumb">
+              <img src="assets/images/preview/strategy_action.webp" alt="DOCX 원본 썸네일">
+            </div>
+            <div class="output-body">
+              <span class="output-type-tag">SOURCE / DOCX</span>
+              <h4 class="output-title">전략 보고서 워드 원본 (DOCX)</h4>
+              <p class="output-desc">
+                모든 수치, 통계 분석 표, 인용 문헌 및 재현 코드가 포함된 원본 편집용 문서 자산.
+              </p>
+              <div class="output-actions">
+                <a href="assets/documents/wow_membership_strategy_report.docx" download class="btn-secondary btn-sm">
+                  <span>DOCX 파일 다운로드 (17MB)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- E. My Contribution -->
+      <div class="detail-section-block">
+        <h3 class="detail-section-title">E. My Contribution</h3>
+        <div class="detail-prose">
+          <ul style="list-style-type: square; padding-left: 20px;">
+            <li><strong>비즈니스 문제 정의 및 가설 설정:</strong> 쿠팡 와우 멤버십의 단순 이탈률 관리를 넘어, 비용 효과성과 CLV(고객생애가치)를 연계한 의사결정 체계 설계.</li>
+            <li><strong>데이터 파이프라인 및 머신러닝 모델링:</strong> 8,000명 원본 데이터를 바탕으로 층화 교차검증을 수행하고, 로지스틱 회귀를 최종 채택하여 Lift@10% 3.14배(상위 10% 위험군 포착률 31.6%)의 성능 달성.</li>
+            <li><strong>설명 가능한 AI(SHAP) 분석 구현:</strong> 단순 블랙박스 예측을 배제하고 개별 변수의 로그오즈 기여도를 산출하여 경영진이 납득할 수 있는 위험 동인(경쟁사 보유, 배송 지연, 에코시스템 미이용) 도출.</li>
+            <li><strong>CLV 기반 예산 시뮬레이션 및 A/B 테스트 가이드라인 수립:</strong> 가상 예산 1,300만 원에 대해 손익분기 인과 반영률을 도출하고, 1단계 부가서비스 체험 우선 집행 후 단계적 확장을 권고하는 리스크 최소화 방안 제시.</li>
+            <li><strong>멀티미디어 인터랙티브 출판물 제작:</strong> 정적 보고서에 머물지 않고 웹 표준 기반 3D 인터랙티브 E-Book 및 모션 발표 데크를 완성하여 이해관계자 접근성 극대화.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 3: ARCHIVE VIEW
+       ========================================================================= -->
+  <section id="view-archive" class="page-view">
+    <div class="container" style="padding-bottom: 80px;">
+      <div class="section-header">
+        <span class="section-label">CURATED REPOSITORY</span>
+        <h2 class="section-title">PROJECT ARCHIVE</h2>
+        <p class="section-desc">
+          AI SMART WORK 과정에서 산출된 검증된 공식 산출물 및 미디어 자산 목록입니다.
+        </p>
+      </div>
+
+      <!-- Archive Filter Bar -->
+      <div class="archive-filter-bar">
+        <button class="archive-filter-btn active" data-filter="all">ALL ASSETS (6)</button>
+        <button class="archive-filter-btn" data-filter="reports">REPORTS &amp; DOCS (2)</button>
+        <button class="archive-filter-btn" data-filter="digital">DIGITAL &amp; WEB (3)</button>
+        <button class="archive-filter-btn" data-filter="audio">AUDIO (1)</button>
+      </div>
+
+      <!-- Archive Table -->
+      <table class="archive-table" aria-label="Archive Materials List">
+        <thead>
+          <tr>
+            <th style="width: 45%;">DELIVERABLE / ASSET</th>
+            <th style="width: 20%;">CATEGORY</th>
+            <th style="width: 15%;">FORMAT</th>
+            <th style="width: 20%; text-align: right;">ACTION</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Item 1: PDF -->
+          <tr data-category="reports">
+            <td>
+              <span class="archive-item-title">와우멤버십 고객 이탈 방지 및 수익성 개선 전략 보고서</span>
+              <span class="archive-item-desc">19페이지 최종 심층 분석 보고서 (경영진 요약, SHAP, CLV 예산안)</span>
+            </td>
+            <td>REPORTS</td>
+            <td>PDF (1.4MB)</td>
+            <td style="text-align: right;">
+              <button class="btn-primary btn-sm" data-modal-target="assets/documents/wow_membership_strategy_report.pdf" data-modal-title="전략 보고서 (PDF)">열람</button>
+            </td>
+          </tr>
+
+          <!-- Item 2: DOCX -->
+          <tr data-category="reports">
+            <td>
+              <span class="archive-item-title">와우멤버십 최종 보고서 원본 워드 문서</span>
+              <span class="archive-item-desc">분석 원천 표, 참고문헌(APA 7판), 분석 코드 스니펫 포함 원본</span>
+            </td>
+            <td>DOCUMENTS</td>
+            <td>DOCX (17MB)</td>
+            <td style="text-align: right;">
+              <a href="assets/documents/wow_membership_strategy_report.docx" download class="btn-secondary btn-sm">다운로드</a>
+            </td>
+          </tr>
+
+          <!-- Item 3: 3D E-Book -->
+          <tr data-category="digital">
+            <td>
+              <span class="archive-item-title">와우멤버십 3D 인터랙티브 E-Book 애플리케이션</span>
+              <span class="archive-item-desc">고해상도 렌더링, 3D 책장 넘김 효과, 목차 내비게이션 및 반응형 뷰어</span>
+            </td>
+            <td>DIGITAL / WEB</td>
+            <td>HTML5 / WebP</td>
+            <td style="text-align: right;">
+              <button class="btn-primary btn-sm" data-modal-target="embeds/ebook/index.html" data-modal-title="3D 인터랙티브 E-Book">실행</button>
+            </td>
+          </tr>
+
+          <!-- Item 4: Motion Deck Intro -->
+          <tr data-category="digital">
+            <td>
+              <span class="archive-item-title">전략 브리프 인터랙티브 모션 데크 (도입)</span>
+              <span class="archive-item-desc">1분 요약용 인트로 모션 및 음성 나레이션 지원 웹 프레젠테이션</span>
+            </td>
+            <td>DIGITAL / WEB</td>
+            <td>HTML5 Motion</td>
+            <td style="text-align: right;">
+              <button class="btn-secondary btn-sm" data-modal-target="embeds/motion_intro.html" data-modal-title="모션 데크 (도입)">실행</button>
+            </td>
+          </tr>
+
+          <!-- Item 5: Motion Deck Conclusion -->
+          <tr data-category="digital">
+            <td>
+              <span class="archive-item-title">전략 브리프 인터랙티브 모션 데크 (결론)</span>
+              <span class="archive-item-desc">A/B 테스트 및 단계적 실행 로드맵 인터랙티브 모션 슬라이드</span>
+            </td>
+            <td>DIGITAL / WEB</td>
+            <td>HTML5 Motion</td>
+            <td style="text-align: right;">
+              <button class="btn-secondary btn-sm" data-modal-target="embeds/motion_conclusion.html" data-modal-title="모션 데크 (결론)">실행</button>
+            </td>
+          </tr>
+
+          <!-- Item 6: Main Audio -->
+          <tr data-category="audio">
+            <td>
+              <span class="archive-item-title">VERTIGO_V2 포트폴리오 메인 배경음악</span>
+              <span class="archive-item-desc">포트폴리오 몰입감을 위해 마스터링된 미니멀 오디오 사운드트랙</span>
+            </td>
+            <td>AUDIO</td>
+            <td>WAV / M4A</td>
+            <td style="text-align: right;">
+              <a href="assets/audio/VERTIGO_V2.wav" download class="btn-secondary btn-sm">WAV 다운로드</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       Global Floating BGM Player
+       ========================================================================= -->
+  <div class="floating-bgm-player" aria-label="Audio Soundtrack Controller">
+    <button class="bgm-play-btn" id="bgm-toggle-btn" aria-label="Play BGM">
+      ▶
+    </button>
+    <div class="bgm-info">
+      <span class="bgm-title">VERTIGO V2</span>
+      <span class="bgm-status">
+        <span class="bgm-status-dot"></span>
+        <span id="bgm-status-text">OFFLINE</span>
+      </span>
+    </div>
+    <div class="bgm-wave" aria-hidden="true">
+      <span class="bgm-wave-bar"></span>
+      <span class="bgm-wave-bar"></span>
+      <span class="bgm-wave-bar"></span>
+      <span class="bgm-wave-bar"></span>
+    </div>
+
+    <!-- Dual Source Audio (Optimized M4A + Lossless WAV fallback) -->
+    <audio id="bgm-audio" preload="metadata">
+      <source src="assets/audio/VERTIGO_V2.m4a" type="audio/mp4">
+      <source src="assets/audio/VERTIGO_V2.wav" type="audio/wav">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <!-- =========================================================================
+       Modal Viewer for Embedded PDF, E-Book, and Motion
+       ========================================================================= -->
+  <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content-wrapper">
+      <div class="modal-header">
+        <div class="modal-title">
+          <span style="font-size: 1.2rem;">❐</span>
+          <span id="modal-title">Viewer</span>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+      </div>
+      <iframe class="modal-frame-body" id="modal-frame" src="about:blank" title="Embedded Content Viewer" allow="fullscreen"></iframe>
+    </div>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        © 2024 PARK JIWON. HALLYM UNIVERSITY BUSINESS ADMINISTRATION.<br>
+        All rights reserved. Dedicated for AI SMART WORK Portfolio.
+      </div>
+      <div class="footer-meta">
+        DESIGNED &amp; DEVELOPED WITH VANILLA STACK
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
