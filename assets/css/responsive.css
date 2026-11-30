@@ -1,0 +1,65 @@
+/* Responsive adaptations */
+
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 64px;
+  }
+
+  .nav-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .hero-title {
+    font-size: 2.6rem;
+  }
+
+  .hero-profile-bar {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .featured-metrics {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .project-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .outputs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .archive-table th:nth-child(3),
+  .archive-table td:nth-child(3) {
+    display: none;
+  }
+
+  .floating-bgm-player {
+    bottom: 16px;
+    right: 16px;
+    padding: 6px 14px 6px 8px;
+  }
+
+  .bgm-play-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 0.75rem;
+  }
+
+  .bgm-title {
+    font-size: 0.72rem;
+  }
+}
