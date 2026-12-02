@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>와우(WOW) 멤버십 고객 이탈 방지 및 수익성 개선 전략 보고서 — 3D E-Book</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Top Navigation Bar -->
+    <header class="top-navbar">
+        <div class="brand-section">
+            <span class="brand-badge">COUPANG WOW</span>
+            <span class="brand-title">데이터 기반 와우 멤버십 고객 이탈 방지 및 수익성 개선 전략</span>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-ui" id="btn-toc-toggle">
+                <span class="btn-icon">☰</span>
+                <span class="btn-label">목차</span>
+            </button>
+            <button class="btn-ui" id="btn-sound-toggle" title="효과음 켜기/끄기">
+                <span class="btn-icon">🔊</span>
+                <span class="btn-label">효과음 OFF</span>
+            </button>
+            <button class="btn-ui" id="btn-fullscreen">
+                <span class="btn-icon">⛶</span>
+                <span class="btn-label">전체 화면</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main 3D Book Viewport -->
+    <main class="viewport-area" id="book-viewport">
+        <!-- 19 High-Res Pages (Generated from Source PDF) -->
+        <div class="book-page-item" data-image="assets/pages/page-001.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-002.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-003.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-004.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-005.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-006.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-007.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-008.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-009.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-010.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-011.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-012.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-013.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-014.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-015.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-016.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-017.webp"></div>
+        <div class="book-page-item" data-image="assets/pages/page-018.webp"></div>
+            </main>
+
+    <!-- Bottom Navigation Bar -->
+    <footer class="bottom-navbar">
+        <div class="progress-container">
+            <div class="progress-bar-fill" id="page-progress-bar"></div>
+        </div>
+
+        <div class="nav-left">
+            <button class="nav-arrow-btn" id="btn-prev" title="이전 페이지 (←)">‹</button>
+            <div class="page-counter-box">
+                <span class="page-label" id="current-page-label">표지 (1 / 18)</span>
+            </div>
+            <button class="nav-arrow-btn" id="btn-next" title="다음 페이지 (→)">›</button>
+        </div>
+
+        <div class="nav-center">
+            <span style="font-size:0.84rem; color:var(--text-muted);">페이지 이동:</span>
+            <input type="number" class="page-jump-input" id="page-number-input" min="1" max="18" value="1">
+            <span style="font-size:0.84rem; color:var(--text-muted);">/ 18</span>
+        </div>
+
+        <div class="nav-right">
+            <button class="btn-ui" id="btn-zoom-out" title="축소">－</button>
+            <span id="zoom-level-text" style="font-size:0.85rem; font-weight:600; min-width:40px; text-align:center;">100%</span>
+            <button class="btn-ui" id="btn-zoom-in" title="확대">＋</button>
+            <button class="btn-ui" id="btn-zoom-reset" title="원래 크기">초기화</button>
+        </div>
+    </footer>
+
+    <!-- Table of Contents Sidebar Drawer -->
+    <aside class="toc-drawer" id="toc-drawer">
+        <div class="toc-header">
+            <span class="toc-heading">보고서 목차 (Contents)</span>
+            <button class="btn-ui" id="btn-toc-close">✕</button>
+        </div>
+        <div class="toc-content">
+            <ul class="toc-list" id="toc-list">
+                <!-- Injected dynamically by navigation.js -->
+            </ul>
+        </div>
+    </aside>
+
+    <!-- Intro Splash Overlay -->
+    <div class="intro-overlay" id="intro-overlay">
+        <div class="intro-card">
+            <span class="intro-badge">STRATEGY REPORT · CRM · CLV</span>
+            <h1 class="intro-title">데이터 기반 와우 멤버십<br>고객 이탈 방지 및 수익성 개선 전략</h1>
+            <p class="intro-sub">
+                RFM · K-means · 해지 예측(Logistic/Boosting) · SHAP · CLV 기반 고객 유지 전략<br>
+                실제 종이책과 동일한 3D 페이지 넘김 인터랙티브 e-book
+            </p>
+            <button class="btn-start" id="btn-start-reading">보고서 읽기 시작 (3D 펼치기) 📖</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="js/book.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
